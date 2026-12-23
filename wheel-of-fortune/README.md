@@ -1,0 +1,58 @@
+# Wheel of Fortune-style game
+
+**Status:** Live
+
+This is my fan-made, Wheel of Fortune-style game. Viewers come up on the live, spin, call letters and try to solve the puzzle. It has no connection to the TV show.
+
+![A fresh puzzle on the board with its category underneath](shots/01-puzzle-board.png)
+
+*A fresh puzzle on the board with its category underneath*
+
+## What I built
+
+I built the wheel, the puzzle board and the host panel. When a player calls a letter I hit it once, and the board turns over every one of them and pays the player.
+
+![The wheel mid-spin](shots/02-the-spin.jpg)
+
+*The wheel mid-spin*
+
+![Letters turn over and the money goes to the player who called them](shots/03-letters-revealed.png)
+
+*Letters turn over and the money goes to the player who called them*
+
+![Solved, and the round money is banked](shots/04-solved.png)
+
+*Solved, and the round money is banked*
+
+## The bonus round
+
+The winner picks one of three categories. The board gives them R, S, T, L, N and E, and then they call four more letters of their own.
+
+![The bonus round opens with a choice of three categories](shots/05-bonus-categories.png)
+
+*The bonus round opens with a choice of three categories*
+
+![The bonus puzzle: R S T L N E are given, then the player picks four more](shots/06-bonus-round.png)
+
+*The bonus puzzle: R S T L N E are given, then the player picks four more*
+
+## The puzzles
+
+There are 5,766 puzzles built in. 2,672 are toss-ups, 2,038 are for the regular rounds and 1,056 are for the bonus. Each round gets a step harder. I can also pick from 48 categories when the room wants something specific, like cartoons.
+
+![The host panel, where I pick a round or a category, spin, and call letters](shots/07-host-panel.png)
+
+*The host panel, where I pick a round or a category, spin, and call letters*
+
+## Tools
+
+HTML, CSS and JavaScript in the browser. I design it, direct it and test it on my live shows, and I build it with AI coding agents.
+
+The players and scores in these pictures are made up, and the money is play money.
+
+## What's new
+
+- **December 20, 2026:** I can pick the puzzle category from my panel.
+- **December 14, 2026:** 282 new puzzles: anime, cartoons, TV and the odd ones.
+
+[Back to the showcase](../README.md)
