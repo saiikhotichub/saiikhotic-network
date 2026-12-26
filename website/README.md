@@ -50,7 +50,7 @@ This is where people come to play. The site is [saiikhoticnetwork.live](https://
 
 *The page where players get skips for the line. I blurred the prices in this picture.*
 
-**Profile and leaderboard.** Levels, badges and the website leaderboard are marked coming soon.
+**Profile and leaderboard.** The leaderboard shows the top players for each game, straight from the live shows. Levels and badges are marked coming soon.
 
 ![Player Profile. Levels and badges are coming soon.](shots/10-profile.jpg)
 
@@ -76,6 +76,8 @@ These are pictures of the real public pages.
 
 ## What's new
 
+- **December 25, 2026:** The home page now follows my host panel: on a night with no show, it skips to the next one.
+- **December 23, 2026:** The Leaderboard page is live, with the top players for each game.
 - **December 12, 2026:** The Line page is easier to read. Your spot is up top, then who's on the panel and who's next.
 - **December 3, 2026:** Home got a Discord box and a carousel for the partnered apps.
 - **November 30, 2026:** Skip Drop: send one of your skips to another player.

@@ -1,6 +1,6 @@
 # Stream overlays
 
-**Status:** Live, motion versions in testing
+**Status:** Live
 
 These go on top of the game while I'm live. I press one key on my desk and it plays.
 
@@ -18,7 +18,7 @@ The frame, the banner and my character come in with whatever I need to say, and 
 
 ## Motion explainers
 
-I'm turning the messages into motion. These are built and tested, and they aren't on stream yet.
+I turned the messages into motion. The page draws them live, so there is no video file to swap when the words change.
 
 ![How to Join, moving.](shots/07-motion-join.gif)
 
@@ -88,6 +88,9 @@ These are on a plain dark background for the pictures. On stream the game shows 
 
 ## What's new
 
+- **December 25, 2026:** The teleprompter line now moves right to left and slower, so it's easy to read.
+- **December 25, 2026:** Fixed the opening credits starting by themselves. A failed read now changes nothing on screen.
+- **December 24, 2026:** A short How to play panel and a moving line at the bottom show how to join while the show keeps going.
 - **December 14, 2026:** The show closes with ending credits that thank every player by name.
 - **December 11, 2026:** Opening credits play before the show from one key.
 

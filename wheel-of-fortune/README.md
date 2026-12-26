@@ -12,7 +12,7 @@ This is my fan-made, Wheel of Fortune-style game. Viewers come up on the live, s
 
 I built the wheel, the puzzle board and the host panel. When a player calls a letter I hit it once, and the board turns over every one of them and pays the player.
 
-![The wheel mid-spin](shots/02-the-spin.jpg)
+![The wheel mid-spin](shots/02-the-spin.png)
 
 *The wheel mid-spin*
 
@@ -52,6 +52,7 @@ The players and scores in these pictures are made up, and the money is play mone
 
 ## What's new
 
+- **December 23, 2026:** Each new game counts on the leaderboard by itself.
 - **December 20, 2026:** I can pick the puzzle category from my panel.
 - **December 14, 2026:** 282 new puzzles: anime, cartoons, TV and the odd ones.
 

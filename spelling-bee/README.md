@@ -36,6 +36,8 @@ If they miss it, the word passes to the next person, and if they spell it, the f
 
 It works for 1 to 30 players and there's a teams mode. The levels go from kindergarten all the way up to Pro.
 
+Every word spelled right is a point. The points stay with the player from show to show, and the game has its own leaderboard.
+
 ## The host panel
 
 My panel shows me the word, the definition and how to say it. That part matters, because some of these words I've never said out loud before.
@@ -46,8 +48,12 @@ My panel shows me the word, the definition and how to say it. That part matters,
 
 ## Tools
 
-HTML, CSS and JavaScript in the browser. The word list has 339 words of its own and 2,184 more from SpellQuiz word lists. I design it, direct it and test it on my live shows, and I build it with AI coding agents.
+HTML, CSS and JavaScript in the browser. The word list has 339 words of its own 2,184 from SpellQuiz word lists, and 840 more added in December 2026. I design it, direct it and test it on my live shows, and I build it with AI coding agents.
 
 The players in these pictures are made up.
+
+## What's new
+
+- **December 23, 2026:** The Spelling Bee keeps each player's points now, has its own leaderboard and got 840 new words.
 
 [Back to the showcase](../README.md)

@@ -26,7 +26,7 @@ When a word wins, I can put the sound-it-out line up on the board.
 
 *The sound-it-out line, for when the word wins*
 
-There are four rounds worth 100, 200, 300 and 500, and the Final Boss card pays double. Players also get one Phone a Friend.
+There are four rounds worth 100, 200, 300 and 500, and the Final Boss card pays double. Players also get one Phone a Friend. There's a bonus round with nothing but tongue-twisters, easy and hard ones mixed.
 
 ![The Final Boss round pays double](shots/05-final-boss.png)
 
@@ -42,8 +42,12 @@ There are four rounds worth 100, 200, 300 and 500, and the Final Boss card pays 
 
 ## Tools
 
-HTML, CSS and JavaScript in the browser, with 54 cards so far. I design it, direct it and test it, and I build it with AI coding agents.
+HTML, CSS and JavaScript in the browser, with 870 cards so far. I design it, direct it and test it, and I build it with AI coding agents.
 
 The players in these pictures are made up.
+
+## What's new
+
+- **December 24, 2026:** I added a bonus round with nothing but tongue-twisters, all four levels mixed, and wrote 40 new ones.
 
 [Back to the showcase](../README.md)

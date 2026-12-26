@@ -21,7 +21,7 @@ This page is the proof of work. Everything here is something I designed, directe
 </tr>
 <tr>
 <td width="50%" align="center" valign="top"><a href="spelling-bee/README.md"><img src="spelling-bee/shots/03-correct.png" alt="Every tile turns over green: correct" width="100%"></a><br><b><a href="spelling-bee/README.md">Spelling Bee</a></b><br><sub>Live</sub><br>A live spelling bee with a word clock, lives, and tiles that stay face down until you finish.</td>
-<td width="50%" align="center" valign="top"><a href="spades/README.md"><img src="spades/shots/04-trick-in-play.png" alt="A book in play, with my hand along the bottom" width="100%"></a><br><b><a href="spades/README.md">Spades</a></b><br><sub>Live beta</sub><br>A four-player Spades table. Everybody plays from their own phone and the stream watches the big table.</td>
+<td width="50%" align="center" valign="top"><a href="spades/README.md"><img src="spades/shots/04-trick-in-play.jpg" alt="A book in play, with my hand along the bottom" width="100%"></a><br><b><a href="spades/README.md">Spades</a></b><br><sub>Live beta</sub><br>A four-player Spades table. Everybody plays from their own phone and the stream watches the big table.</td>
 </tr>
 <tr>
 <td width="50%" align="center" valign="top"><a href="read-em-and-weep/README.md"><img src="read-em-and-weep/shots/03-reading-a-card.png" alt="Flip it, start the clock and read it out loud. A missed word lights up red" width="100%"></a><br><b><a href="read-em-and-weep/README.md">Read 'em and Weep</a></b><br><sub>In development</sub><br>Players read a card out loud. Big words, tongue-twisters, a clock, and me as the judge.</td>
@@ -41,21 +41,21 @@ This page is the proof of work. Everything here is something I designed, directe
 </tr>
 <tr>
 <td width="50%" align="center" valign="top"><a href="intro/README.md"><img src="intro/shots/04-full-logo.jpg" alt="The full logo with the tagline: Where Ideas Become The Bridge." width="100%"></a><br><b><a href="intro/README.md">The network intro</a></b><br><sub>Finished</sub><br>A 14-second logo intro for The Saiikhotic Network.</td>
-<td width="50%" align="center" valign="top"><a href="stream-overlays/README.md"><img src="stream-overlays/shots/01-message-join.png" alt="One key press brings in the TV frame, the banner, my character and a message. On stream the background is transparent and the game shows through." width="100%"></a><br><b><a href="stream-overlays/README.md">Stream overlays</a></b><br><sub>Live, motion versions in testing</sub><br>What pops up over the live show. Messages, credits and leaderboards, all from one key.</td>
+<td width="50%" align="center" valign="top"><a href="stream-overlays/README.md"><img src="stream-overlays/shots/01-message-join.png" alt="One key press brings in the TV frame, the banner, my character and a message. On stream the background is transparent and the game shows through." width="100%"></a><br><b><a href="stream-overlays/README.md">Stream overlays</a></b><br><sub>Live</sub><br>What pops up over the live show. Messages, credits and leaderboards, all from one key.</td>
 </tr>
 </table>
 
 ## What's new
 
+- **December 26, 2026** · [Spades](spades/README.md): Bidding rules: every team bids at least 4 books, and Nil only opens up when a team is below zero. The second partner gets their lowest bid filled in.
+- **December 25, 2026** · [Stream overlays](stream-overlays/README.md): The teleprompter line now moves right to left and slower, so it's easy to read.
+- **December 25, 2026** · [Stream overlays](stream-overlays/README.md): Fixed the opening credits starting by themselves. A failed read now changes nothing on screen.
+- **December 25, 2026** · [saiikhoticnetwork.live](website/README.md): The home page now follows my host panel: on a night with no show, it skips to the next one.
+- **December 24, 2026** · [Read 'em and Weep](read-em-and-weep/README.md): I added a bonus round with nothing but tongue-twisters, all four levels mixed, and wrote 40 new ones.
+- **December 24, 2026** · [Stream overlays](stream-overlays/README.md): A short How to play panel and a moving line at the bottom show how to join while the show keeps going.
+- **December 23, 2026** · [Wheel of Fortune-style game](wheel-of-fortune/README.md): Each new game counts on the leaderboard by itself.
+- **December 23, 2026** · [Family Feud-style game](family-feud/README.md): Each new match counts on the leaderboard by itself.
+- **December 23, 2026** · [saiikhoticnetwork.live](website/README.md): The Leaderboard page is live, with the top players for each game.
+- **December 23, 2026** · [Spelling Bee](spelling-bee/README.md): The Spelling Bee keeps each player's points now, has its own leaderboard and got 840 new words.
 - **December 22, 2026** · [Spades](spades/README.md): Moderators can run the Spades table without me now, and there's a bigger table to look at while you wait.
 - **December 21, 2026** · [Commercials](commercials/README.md): A new How to Play commercial is on stream, made for TikTok, with a vertical version.
-- **December 20, 2026** · [Wheel of Fortune-style game](wheel-of-fortune/README.md): I can pick the puzzle category from my panel.
-- **December 18, 2026** · [Family Feud-style game](family-feud/README.md): The host panel fits on my vertical monitor, with big player buttons, and Fast Money answers are one tap.
-- **December 14, 2026** · [Stream overlays](stream-overlays/README.md): The show closes with ending credits that thank every player by name.
-- **December 14, 2026** · [Wheel of Fortune-style game](wheel-of-fortune/README.md): 282 new puzzles: anime, cartoons, TV and the odd ones.
-- **December 12, 2026** · [saiikhoticnetwork.live](website/README.md): The Line page is easier to read. Your spot is up top, then who's on the panel and who's next.
-- **December 12, 2026** · [Family Feud-style game](family-feud/README.md): Matches are first to 300 now, with sudden death if nobody gets there.
-- **December 11, 2026** · [Stream overlays](stream-overlays/README.md): Opening credits play before the show from one key.
-- **December 9, 2026** · [Spades](spades/README.md): The table has a chat, with a filter on it.
-- **December 9, 2026** · [Family Feud-style game](family-feud/README.md): Player averages count every turn to answer, the way basketball counts shots.
-- **December 4, 2026** · [Spades](spades/README.md): Whoever owns the table can change the rules from a phone, and the table can vote to kick.

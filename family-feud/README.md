@@ -118,6 +118,7 @@ The teams and scores in these pictures are made up.
 
 ## What's new
 
+- **December 23, 2026:** Each new match counts on the leaderboard by itself.
 - **December 18, 2026:** The host panel fits on my vertical monitor, with big player buttons, and Fast Money answers are one tap.
 - **December 12, 2026:** Matches are first to 300 now, with sudden death if nobody gets there.
 - **December 9, 2026:** Player averages count every turn to answer, the way basketball counts shots.

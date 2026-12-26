@@ -20,7 +20,7 @@ You scan a code or type one in, pick a seat and play. Your cards only show on yo
 
 *Bidding: I call how many books my hand is worth*
 
-![A book in play, with my hand along the bottom](shots/04-trick-in-play.png)
+![A book in play, with my hand along the bottom](shots/04-trick-in-play.jpg)
 
 *A book in play, with my hand along the bottom*
 
@@ -30,7 +30,7 @@ You scan a code or type one in, pick a seat and play. Your cards only show on yo
 
 ## On the phone
 
-The phone tells you when it's your turn. You bid from it and you play your cards from it.
+The phone tells you when it's your turn. You bid from it and you play your cards from it. A team always has to bid at least 4 books, so if your partner already bid, the lowest bid you can make is filled in for you.
 
 ![The same moment on a player's phone](shots/06-phone-bidding.png)
 
@@ -52,6 +52,7 @@ The players in these pictures are made up.
 
 ## What's new
 
+- **December 26, 2026:** Bidding rules: every team bids at least 4 books, and Nil only opens up when a team is below zero. The second partner gets their lowest bid filled in.
 - **December 22, 2026:** Moderators can run the Spades table without me now, and there's a bigger table to look at while you wait.
 - **December 9, 2026:** The table has a chat, with a filter on it.
 - **December 4, 2026:** Whoever owns the table can change the rules from a phone, and the table can vote to kick.
