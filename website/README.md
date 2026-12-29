@@ -50,21 +50,21 @@ This is where people come to play. The site is [saiikhoticnetwork.live](https://
 
 *The page where players get skips for the line. I blurred the prices in this picture.*
 
-**Profile and leaderboard.** The leaderboard shows the top players for each game, straight from the live shows. Levels and badges are marked coming soon.
+**Profile and leaderboard.** The leaderboard shows the top players for each game, straight from the live shows. Sign in and your profile shows your own stats, your place in every game you've played, and your level from 1 to 55. Badges are marked coming soon. The Saiikhotic Records button on the leaderboard page is for clips of people rapping on the show, newest first.
 
-![Player Profile. Levels and badges are coming soon.](shots/10-profile.jpg)
+![Player Profile. Sign in to see your level, your stats and your place in every game. Badges are coming soon.](shots/10-profile.jpg)
 
-*Player Profile. Levels and badges are coming soon.*
+*Player Profile. Sign in to see your level, your stats and your place in every game. Badges are coming soon.*
 
-![Leaderboard on the website is coming soon. The rankings already run in the companion app and on stream.](shots/11-leaderboard.jpg)
+![The leaderboard. Each game has its own, straight from the live shows.](shots/11-leaderboard.jpg)
 
-*Leaderboard on the website is coming soon. The rankings already run in the companion app and on stream.*
+*The leaderboard. Each game has its own, straight from the live shows.*
 
 ## On a phone
 
 The show is on TikTok, so most people open this on their phone.
 
-<table><tr><td align="center" valign="top" width="25%"><img src="shots/12-phone-home.jpg" alt="Home on a phone." width="220"><br><sub>Home on a phone.</sub></td><td align="center" valign="top" width="25%"><img src="shots/13-phone-shows.jpg" alt="Shows on a phone." width="220"><br><sub>Shows on a phone.</sub></td><td align="center" valign="top" width="25%"><img src="shots/14-phone-line.png" alt="The Line on a phone." width="220"><br><sub>The Line on a phone.</sub></td><td align="center" valign="top" width="25%"><img src="shots/15-phone-apps.jpg" alt="Apps on a phone." width="220"><br><sub>Apps on a phone.</sub></td></tr></table>
+<table><tr><td align="center" valign="top" width="25%"><img src="shots/12-phone-home.jpg" alt="Home on a phone." width="220"><br><sub>Home on a phone.</sub></td><td align="center" valign="top" width="25%"><img src="shots/13-phone-shows.jpg" alt="Shows on a phone." width="220"><br><sub>Shows on a phone.</sub></td><td align="center" valign="top" width="25%"><img src="shots/14-phone-line.jpg" alt="The Line on a phone." width="220"><br><sub>The Line on a phone.</sub></td><td align="center" valign="top" width="25%"><img src="shots/15-phone-apps.jpg" alt="Apps on a phone." width="220"><br><sub>Apps on a phone.</sub></td></tr></table>
 
 <table><tr><td align="center" valign="top" width="25%"><img src="shots/16-phone-rewards.jpg" alt="Rewards on a phone." width="220"><br><sub>Rewards on a phone.</sub></td><td align="center" valign="top" width="25%"><img src="shots/17-phone-skips.jpg" alt="Skips on a phone." width="220"><br><sub>Skips on a phone.</sub></td><td align="center" valign="top" width="25%"><img src="shots/18-phone-profile.jpg" alt="Profile on a phone." width="220"><br><sub>Profile on a phone.</sub></td><td align="center" valign="top" width="25%"><img src="shots/19-phone-leaderboard.jpg" alt="Leaderboard on a phone." width="220"><br><sub>Leaderboard on a phone.</sub></td></tr></table>
 
@@ -76,10 +76,10 @@ These are pictures of the real public pages.
 
 ## What's new
 
-- **December 25, 2026:** The home page now follows my host panel: on a night with no show, it skips to the next one.
-- **December 23, 2026:** The Leaderboard page is live, with the top players for each game.
-- **December 12, 2026:** The Line page is easier to read. Your spot is up top, then who's on the panel and who's next.
-- **December 3, 2026:** Home got a Discord box and a carousel for the partnered apps.
-- **November 30, 2026:** Skip Drop: send one of your skips to another player.
+- **December 28, 2026:** The Leaderboard page has a Saiikhotic Records button for clips of people rapping on the show
+- **December 28, 2026:** The Line: no nightly limit on Super Skips; Skip Drop is 2 skips a night, any mix.
+- **December 28, 2026:** Family Feud leaderboard: Fast Money Best Attempt, Fast Money Wins and Assists; nine boards in three rows.
+- **December 27, 2026:** Leaderboards: Family Feud now goes by points per game, Wheel of Fortune shows all-time winnings, and every place counts straight from 1.
+- **December 27, 2026:** New leaderboards for every game, your own stats and level on your profile, a daily check-in, and one free skip for every account.
 
 [Back to the showcase](../README.md)

@@ -47,15 +47,15 @@ This page is the proof of work. Everything here is something I designed, directe
 
 ## What's new
 
-- **December 26, 2026** · [Spades](spades/README.md): Bidding rules: every team bids at least 4 books, and Nil only opens up when a team is below zero. The second partner gets their lowest bid filled in.
-- **December 25, 2026** · [Stream overlays](stream-overlays/README.md): The teleprompter line now moves right to left and slower, so it's easy to read.
-- **December 25, 2026** · [Stream overlays](stream-overlays/README.md): Fixed the opening credits starting by themselves. A failed read now changes nothing on screen.
-- **December 25, 2026** · [saiikhoticnetwork.live](website/README.md): The home page now follows my host panel: on a night with no show, it skips to the next one.
-- **December 24, 2026** · [Read 'em and Weep](read-em-and-weep/README.md): I added a bonus round with nothing but tongue-twisters, all four levels mixed, and wrote 40 new ones.
-- **December 24, 2026** · [Stream overlays](stream-overlays/README.md): A short How to play panel and a moving line at the bottom show how to join while the show keeps going.
-- **December 23, 2026** · [Wheel of Fortune-style game](wheel-of-fortune/README.md): Each new game counts on the leaderboard by itself.
-- **December 23, 2026** · [Family Feud-style game](family-feud/README.md): Each new match counts on the leaderboard by itself.
-- **December 23, 2026** · [saiikhoticnetwork.live](website/README.md): The Leaderboard page is live, with the top players for each game.
-- **December 23, 2026** · [Spelling Bee](spelling-bee/README.md): The Spelling Bee keeps each player's points now, has its own leaderboard and got 840 new words.
-- **December 22, 2026** · [Spades](spades/README.md): Moderators can run the Spades table without me now, and there's a bigger table to look at while you wait.
-- **December 21, 2026** · [Commercials](commercials/README.md): A new How to Play commercial is on stream, made for TikTok, with a vertical version.
+- **December 29, 2026** · [Spades](spades/README.md): You can renege now, and you can get caught: call it, pick who and pick the book. Bids go by team, and the leaderboard ranks how good you are.
+- **December 29, 2026** · [Spades](spades/README.md): Spades has a whole new look, with a new table, cards and player pictures, and phones always show the game sideways.
+- **December 28, 2026** · [Wheel of Fortune-style game](wheel-of-fortune/README.md): The wheel's spin and clicks play at half volume, so they sit under the voices.
+- **December 28, 2026** · [saiikhoticnetwork.live](website/README.md): The Leaderboard page has a Saiikhotic Records button for clips of people rapping on the show
+- **December 28, 2026** · [saiikhoticnetwork.live](website/README.md): The Line: no nightly limit on Super Skips; Skip Drop is 2 skips a night, any mix.
+- **December 28, 2026** · [saiikhoticnetwork.live](website/README.md): Family Feud leaderboard: Fast Money Best Attempt, Fast Money Wins and Assists; nine boards in three rows.
+- **December 28, 2026** · [Spades](spades/README.md): The board rule is gone: everybody bids what they want, and either partner can go Nil.
+- **December 28, 2026** · [Family Feud-style game](family-feud/README.md): Host picks the two Fast Money players and who goes first, and taps who said the steal. Assists count now.
+- **December 27, 2026** · [Stream overlays](stream-overlays/README.md): The moving line at the bottom of the stream now has a black bar behind it, so the words are clear on any background.
+- **December 27, 2026** · [Wheel of Fortune-style game](wheel-of-fortune/README.md): The game goes through all 48 puzzle categories now before any of them comes back.
+- **December 27, 2026** · [saiikhoticnetwork.live](website/README.md): Leaderboards: Family Feud now goes by points per game, Wheel of Fortune shows all-time winnings, and every place counts straight from 1.
+- **December 27, 2026** · [saiikhoticnetwork.live](website/README.md): New leaderboards for every game, your own stats and level on your profile, a daily check-in, and one free skip for every account.

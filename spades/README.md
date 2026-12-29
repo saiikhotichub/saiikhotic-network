@@ -4,7 +4,7 @@
 
 A full Spades game for my community. Four people play from their own phones, and the big table goes up on stream for everybody else to watch.
 
-![Every game opens with an intro card for each player, with their record and tier](shots/01-player-intro.png)
+![Every game opens with an intro card for each player, with their record and tier](shots/01-player-intro.jpg)
 
 *Every game opens with an intro card for each player, with their record and tier*
 
@@ -12,11 +12,11 @@ A full Spades game for my community. Four people play from their own phones, and
 
 You scan a code or type one in, pick a seat and play. Your cards only show on your phone. The table on stream shows the books, the bids and the score.
 
-![The deal goes around the table one card at a time](shots/02-the-deal.png)
+![The deal goes around the table one card at a time](shots/02-the-deal.jpg)
 
 *The deal goes around the table one card at a time*
 
-![Bidding: I call how many books my hand is worth](shots/03-bidding.png)
+![Bidding: I call how many books my hand is worth](shots/03-bidding.jpg)
 
 *Bidding: I call how many books my hand is worth*
 
@@ -24,25 +24,43 @@ You scan a code or type one in, pick a seat and play. Your cards only show on yo
 
 *A book in play, with my hand along the bottom*
 
-![The end of a hand: books made, points and the running score](shots/05-hand-score.png)
+![The end of a hand: books made, points and the running score](shots/05-hand-score.jpg)
 
 *The end of a hand: books made, points and the running score*
 
+## The look
+
+The table, the cards and the player pictures got a whole new design. Every card has big corners you can read when they overlap, and every king, queen, jack and joker has its own character. Players without a picture get a crown.
+
 ## On the phone
 
-The phone tells you when it's your turn. You bid from it and you play your cards from it. A team always has to bid at least 4 books, so if your partner already bid, the lowest bid you can make is filled in for you.
+The phone tells you when it's your turn. You bid from it and you play your cards from it. You bid what you want, and if your partner already bid, you see their number next to yours. While everybody is bidding, partners can talk with one tap, like "I got nothing" or "I'm going Nile", and the whole table sees it.
 
-![The same moment on a player's phone](shots/06-phone-bidding.png)
+The game always shows sideways on a phone, even if you hold it upright or your rotation is locked, so the cards stay big enough to read and tap.
+
+![The same moment on a player's phone](shots/06-phone-bidding.jpg)
 
 *The same moment on a player's phone*
 
-![A player's phone: their cards, the table and whose turn it is](shots/07-phone-hand.png)
+![A player's phone: their cards, the table and whose turn it is](shots/07-phone-hand.jpg)
 
 *A player's phone: their cards, the table and whose turn it is*
 
+## Getting caught
+
+You can play the wrong suit and the game won't tell on you. If somebody thinks you did it, they tap Renege, pick who and pick the book, with every book face down and 30 seconds on the clock. Get it right and 30 points change teams at the end of the hand. Get it wrong and the points go the other way.
+
+![Calling a renege: pick who, then pick the book, with 30 seconds on the clock](shots/08-phone-renege.jpg)
+
+*Calling a renege: pick who, then pick the book, with 30 seconds on the clock*
+
+## The leaderboard
+
+It ranks how good you are, so playing the most games doesn't put you first. Win rate counts the most, then books a hand, how often you set the other team, bids you made and achievements.
+
 ## Keeping the table going without me
 
-There's a line for the next players, a chat with a filter on it, and a vote to kick somebody who isn't playing right. I also have moderators, the Den Mother and the Den Fathers. They can change the rules and reset the table, so a game keeps going when I'm not there.
+There's a line for the next players, and it goes in order: pairs, single players and me. If somebody's phone drops, a bot plays for them and they have 30 seconds to get back in before the seat can go to the next person. There's also a chat with a filter on it and a vote to kick somebody who isn't playing right. I also have moderators, the Den Mother and the Den Fathers. They can change the rules and reset the table, so a game keeps going when I'm not there.
 
 ## Tools
 
@@ -52,9 +70,10 @@ The players in these pictures are made up.
 
 ## What's new
 
-- **December 26, 2026:** Bidding rules: every team bids at least 4 books, and Nil only opens up when a team is below zero. The second partner gets their lowest bid filled in.
-- **December 22, 2026:** Moderators can run the Spades table without me now, and there's a bigger table to look at while you wait.
-- **December 9, 2026:** The table has a chat, with a filter on it.
-- **December 4, 2026:** Whoever owns the table can change the rules from a phone, and the table can vote to kick.
+- **December 29, 2026:** You can renege now, and you can get caught: call it, pick who and pick the book. Bids go by team, and the leaderboard ranks how good you are.
+- **December 29, 2026:** Spades has a whole new look, with a new table, cards and player pictures, and phones always show the game sideways.
+- **December 28, 2026:** The board rule is gone: everybody bids what they want, and either partner can go Nil.
+- **December 27, 2026:** Nil is back at any score, and partners can talk to each other while they bid.
+- **December 27, 2026:** The line goes in order now, a dropped player has 30 seconds to get back in, and as the host I get in line like everybody else.
 
 [Back to the showcase](../README.md)

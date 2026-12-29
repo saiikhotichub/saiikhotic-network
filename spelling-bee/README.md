@@ -36,7 +36,7 @@ If they miss it, the word passes to the next person, and if they spell it, the f
 
 It works for 1 to 30 players and there's a teams mode. The levels go from kindergarten all the way up to Pro.
 
-Every word spelled right is a point. The points stay with the player from show to show, and the game has its own leaderboard.
+Every word spelled right is a point. The points stay with the player from show to show, and the game has its own leaderboard. The last speller standing is saved as the champion.
 
 ## The host panel
 
@@ -54,6 +54,7 @@ The players in these pictures are made up.
 
 ## What's new
 
+- **December 27, 2026:** The last speller standing is saved as the champion, and the leaderboard goes by championships.
 - **December 23, 2026:** The Spelling Bee keeps each player's points now, has its own leaderboard and got 840 new words.
 
 [Back to the showcase](../README.md)

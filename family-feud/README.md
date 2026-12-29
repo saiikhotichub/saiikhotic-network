@@ -44,7 +44,7 @@ A wrong answer is a strike. After three, the other team gets one chance to steal
 
 *The steal lands and Team Orbit banks the round*
 
-Round 1 has seven answers, round 2 has six and counts double, and round 3 has five and counts triple. The first team to 300 takes the match.
+Round 1 has seven answers, round 2 has six and counts double, and round 3 has five and counts triple. The first team to 300 takes the match, in any round. Clear the whole board and the host sends out the brooms for a clean sweep.
 
 ![Round 2 is worth double, and the strip shows what is still up for grabs](shots/08-round-two-double.png)
 
@@ -68,6 +68,10 @@ If nobody makes it to 300 after round 3, it goes to sudden death.
 
 *The winner screen, with confetti for the team that took the match*
 
+Each team is a family, named after its head player. The family that wins stays up for the next match, and when a team scores, its score box gets big and counts up.
+
+Every answer goes to the player who gave it, live. The leaderboard keeps points per game, points per answer, steals, showdowns won and the best family.
+
 The losing team gets served cheesecake.
 
 ![The losing team gets served cheesecake](shots/13-cheesecake.jpg)
@@ -78,7 +82,7 @@ The losing team gets served cheesecake.
 
 Two players, five questions each, and they need 200 points together. When player two comes up, the first player's answers stay covered.
 
-![Fast Money: five quick answers against the clock](shots/14-fast-money.png)
+![Fast Money: five quick answers against the clock](shots/14-fast-money.jpg)
 
 *Fast Money: five quick answers against the clock*
 
@@ -118,10 +122,10 @@ The teams and scores in these pictures are made up.
 
 ## What's new
 
+- **December 28, 2026:** Host picks the two Fast Money players and who goes first, and taps who said the steal. Assists count now.
+- **December 27, 2026:** Every answer counts for the player who gave it, steals and showdowns are tracked, and the leaderboard goes by points per answer.
+- **December 26, 2026:** The host can call a clean sweep at any time, clear a team's names in one press, and the first team to 300 wins right away, in any round.
+- **December 26, 2026:** Teams are families now, named after their head player. The winning family stays up, and the score gets big and counts up when a team scores.
 - **December 23, 2026:** Each new match counts on the leaderboard by itself.
-- **December 18, 2026:** The host panel fits on my vertical monitor, with big player buttons, and Fast Money answers are one tap.
-- **December 12, 2026:** Matches are first to 300 now, with sudden death if nobody gets there.
-- **December 9, 2026:** Player averages count every turn to answer, the way basketball counts shots.
-- **November 30, 2026:** Player points and a live leaderboard.
 
 [Back to the showcase](../README.md)

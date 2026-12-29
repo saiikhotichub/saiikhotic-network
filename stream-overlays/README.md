@@ -88,10 +88,10 @@ These are on a plain dark background for the pictures. On stream the game shows 
 
 ## What's new
 
+- **December 27, 2026:** The moving line at the bottom of the stream now has a black bar behind it, so the words are clear on any background.
 - **December 25, 2026:** The teleprompter line now moves right to left and slower, so it's easy to read.
 - **December 25, 2026:** Fixed the opening credits starting by themselves. A failed read now changes nothing on screen.
 - **December 24, 2026:** A short How to play panel and a moving line at the bottom show how to join while the show keeps going.
 - **December 14, 2026:** The show closes with ending credits that thank every player by name.
-- **December 11, 2026:** Opening credits play before the show from one key.
 
 [Back to the showcase](../README.md)

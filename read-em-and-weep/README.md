@@ -40,6 +40,8 @@ There are four rounds worth 100, 200, 300 and 500, and the Final Boss card pays 
 
 *The vertical version for TikTok LIVE*
 
+The leaderboard goes by accuracy: how many cards you read right out of all the cards you read.
+
 ## Tools
 
 HTML, CSS and JavaScript in the browser, with 870 cards so far. I design it, direct it and test it, and I build it with AI coding agents.
@@ -48,6 +50,7 @@ The players in these pictures are made up.
 
 ## What's new
 
+- **December 27, 2026:** The player tiles work like my other games, and the leaderboard goes by reading accuracy.
 - **December 24, 2026:** I added a bonus round with nothing but tongue-twisters, all four levels mixed, and wrote 40 new ones.
 
 [Back to the showcase](../README.md)
