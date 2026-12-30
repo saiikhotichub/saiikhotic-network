@@ -2,7 +2,7 @@
 
 **Status:** Live beta
 
-A full Spades game for my community. Four people play from their own phones, and the big table goes up on stream for everybody else to watch.
+A full Spades game for my community. Four people play from their own phones, and the big table goes up on stream for everybody else to watch. People waiting in line can watch on their own phone, from any player's seat.
 
 ![Every game opens with an intro card for each player, with their record and tier](shots/01-player-intro.jpg)
 
@@ -48,9 +48,9 @@ The game always shows sideways on a phone, even if you hold it upright or your r
 
 ## Getting caught
 
-You can play the wrong suit and the game won't tell on you. If somebody thinks you did it, they tap Renege, pick who and pick the book, with every book face down and 30 seconds on the clock. Get it right and 30 points change teams at the end of the hand. Get it wrong and the points go the other way.
+You can play the wrong suit and the game won't tell on you. If somebody thinks you did it, they tap Renege, pick who and pick the book, with every book face down and 30 seconds on the clock. Get it right and 30 points change teams at the end of the hand. Get it wrong and the points go the other way. Everybody gets one call a game.
 
-![Calling a renege: pick who, then pick the book, with 30 seconds on the clock](shots/08-phone-renege.jpg)
+![Calling a renege: pick who, then pick the book, with 30 seconds on the clock](shots/08-phone-renege.png)
 
 *Calling a renege: pick who, then pick the book, with 30 seconds on the clock*
 
@@ -60,7 +60,7 @@ It ranks how good you are, so playing the most games doesn't put you first. Win 
 
 ## Keeping the table going without me
 
-There's a line for the next players, and it goes in order: pairs, single players and me. If somebody's phone drops, a bot plays for them and they have 30 seconds to get back in before the seat can go to the next person. There's also a chat with a filter on it and a vote to kick somebody who isn't playing right. I also have moderators, the Den Mother and the Den Fathers. They can change the rules and reset the table, so a game keeps going when I'm not there.
+There's a line for the next players, and it goes in order: pairs, single players and me. If somebody's phone drops, a bot plays for them and the bot finishes the game if they don't come back. The next person in line comes up when the game is over, and partners come up together. When you lose, you tap Play again or you just watch, so nobody loses a game they walked away from. There's also a chat with a filter on it and a vote to kick somebody who isn't playing right. I also have moderators, the Den Mother and the Den Fathers. They can change the rules and reset the table, so a game keeps going when I'm not there.
 
 ## Tools
 
@@ -70,10 +70,10 @@ The players in these pictures are made up.
 
 ## What's new
 
+- **December 30, 2026:** After a loss you choose: play again or just watch, so a forgotten phone can't cost you a game.
+- **December 30, 2026:** Watch from any player's seat on your phone, a fairer line when a bot is at the table, one renege call a game, and two new kings.
 - **December 29, 2026:** You can renege now, and you can get caught: call it, pick who and pick the book. Bids go by team, and the leaderboard ranks how good you are.
 - **December 29, 2026:** Spades has a whole new look, with a new table, cards and player pictures, and phones always show the game sideways.
 - **December 28, 2026:** The board rule is gone: everybody bids what they want, and either partner can go Nil.
-- **December 27, 2026:** Nil is back at any score, and partners can talk to each other while they bid.
-- **December 27, 2026:** The line goes in order now, a dropped player has 30 seconds to get back in, and as the host I get in line like everybody else.
 
 [Back to the showcase](../README.md)

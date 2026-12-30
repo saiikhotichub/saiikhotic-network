@@ -47,6 +47,8 @@ This page is the proof of work. Everything here is something I designed, directe
 
 ## What's new
 
+- **December 30, 2026** · [Spades](spades/README.md): After a loss you choose: play again or just watch, so a forgotten phone can't cost you a game.
+- **December 30, 2026** · [Spades](spades/README.md): Watch from any player's seat on your phone, a fairer line when a bot is at the table, one renege call a game, and two new kings.
 - **December 29, 2026** · [Spades](spades/README.md): You can renege now, and you can get caught: call it, pick who and pick the book. Bids go by team, and the leaderboard ranks how good you are.
 - **December 29, 2026** · [Spades](spades/README.md): Spades has a whole new look, with a new table, cards and player pictures, and phones always show the game sideways.
 - **December 28, 2026** · [Wheel of Fortune-style game](wheel-of-fortune/README.md): The wheel's spin and clicks play at half volume, so they sit under the voices.
@@ -57,5 +59,3 @@ This page is the proof of work. Everything here is something I designed, directe
 - **December 28, 2026** · [Family Feud-style game](family-feud/README.md): Host picks the two Fast Money players and who goes first, and taps who said the steal. Assists count now.
 - **December 27, 2026** · [Stream overlays](stream-overlays/README.md): The moving line at the bottom of the stream now has a black bar behind it, so the words are clear on any background.
 - **December 27, 2026** · [Wheel of Fortune-style game](wheel-of-fortune/README.md): The game goes through all 48 puzzle categories now before any of them comes back.
-- **December 27, 2026** · [saiikhoticnetwork.live](website/README.md): Leaderboards: Family Feud now goes by points per game, Wheel of Fortune shows all-time winnings, and every place counts straight from 1.
-- **December 27, 2026** · [saiikhoticnetwork.live](website/README.md): New leaderboards for every game, your own stats and level on your profile, a daily check-in, and one free skip for every account.
