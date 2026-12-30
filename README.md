@@ -47,6 +47,7 @@ This page is the proof of work. Everything here is something I designed, directe
 
 ## What's new
 
+- **December 30, 2026** · [Spades](spades/README.md): Letting the renege clock run out uses up your one call for the game.
 - **December 30, 2026** · [Spades](spades/README.md): After a loss you choose: play again or just watch, so a forgotten phone can't cost you a game.
 - **December 30, 2026** · [Spades](spades/README.md): Watch from any player's seat on your phone, a fairer line when a bot is at the table, one renege call a game, and two new kings.
 - **December 29, 2026** · [Spades](spades/README.md): You can renege now, and you can get caught: call it, pick who and pick the book. Bids go by team, and the leaderboard ranks how good you are.
@@ -58,4 +59,3 @@ This page is the proof of work. Everything here is something I designed, directe
 - **December 28, 2026** · [Spades](spades/README.md): The board rule is gone: everybody bids what they want, and either partner can go Nil.
 - **December 28, 2026** · [Family Feud-style game](family-feud/README.md): Host picks the two Fast Money players and who goes first, and taps who said the steal. Assists count now.
 - **December 27, 2026** · [Stream overlays](stream-overlays/README.md): The moving line at the bottom of the stream now has a black bar behind it, so the words are clear on any background.
-- **December 27, 2026** · [Wheel of Fortune-style game](wheel-of-fortune/README.md): The game goes through all 48 puzzle categories now before any of them comes back.
