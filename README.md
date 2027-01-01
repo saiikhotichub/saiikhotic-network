@@ -47,6 +47,7 @@ This page is the proof of work. Everything here is something I designed, directe
 
 ## What's new
 
+- **January 1, 2027** · [Spades](spades/README.md): The big Spades update: a home screen, nine lessons, 52 levels, badges in four ranks, free coins with a shop, smarter bots, and a real shuffle and cut.
 - **December 31, 2026** · [Spades](spades/README.md): I can now put somebody in a bot's seat in the middle of a game. They sit down when the next hand is dealt.
 - **December 31, 2026** · [Spades](spades/README.md): No more reneging: you play the suit that was led, and the cards you can't play go dark.
 - **December 30, 2026** · [saiikhoticnetwork.live](website/README.md): Gave the show's moderators one simple list of jobs, pinned announcements on every moderator's screen, and put their live chat inside the four game control panels
@@ -58,4 +59,3 @@ This page is the proof of work. Everything here is something I designed, directe
 - **December 28, 2026** · [Wheel of Fortune-style game](wheel-of-fortune/README.md): The wheel's spin and clicks play at half volume, so they sit under the voices.
 - **December 28, 2026** · [saiikhoticnetwork.live](website/README.md): The Leaderboard page has a Saiikhotic Records button for clips of people rapping on the show
 - **December 28, 2026** · [saiikhoticnetwork.live](website/README.md): The Line: no nightly limit on Super Skips; Skip Drop is 2 skips a night, any mix.
-- **December 28, 2026** · [saiikhoticnetwork.live](website/README.md): Family Feud leaderboard: Fast Money Best Attempt, Fast Money Wins and Assists; nine boards in three rows.

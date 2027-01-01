@@ -4,9 +4,9 @@
 
 A full Spades game for my community. Four people play from their own phones, and the big table goes up on stream for everybody else to watch. People waiting in line can watch on their own phone, from any player's seat.
 
-![Every game opens with an intro card for each player, with their record and tier](shots/01-player-intro.jpg)
+![Every game opens with an intro card for each player, with their record and badges](shots/01-player-intro.jpg)
 
-*Every game opens with an intro card for each player, with their record and tier*
+*Every game opens with an intro card for each player, with their record and badges*
 
 ## What I built
 
@@ -46,13 +46,31 @@ The game always shows sideways on a phone, even if you hold it upright or your r
 
 *A player's phone: their cards, the table and whose turn it is*
 
+## Home, lessons and levels
+
+The game opens on a home screen with Play, the leaderboard, a shop and Learn to play. Nine short lessons take somebody from their first card to Jokers and Deuces.
+
+![The home screen: play, the leaderboard, the shop and the lessons](shots/08-phone-home.png)
+
+*The home screen: play, the leaderboard, the shop and the lessons*
+
+Every player has a level, and the level is a card. You start at the 3 of Clubs and climb 52 cards to the Big Joker. There are ten kinds of badges, from bronze to platinum. Coins are free, have no cash value, and go to felts, gloves and frames in the shop.
+
+## The bots
+
+I had the bots rebuilt. They only know what a person in that seat could know. Over thousands of test games they won about 78% against the old ones with a standard deck. When somebody drops out, the bot that stands in plays a little like them.
+
+## The deal
+
+The dealer shuffles once or twice, somebody cuts the deck, and everybody sees it happen. The dealer can also deal one round face up, and nobody knows which round it will be. A gloved hand picks up every book.
+
 ## The leaderboard
 
 It ranks how good you are, so playing the most games doesn't put you first. Win rate counts the most, then books a hand, how often you set the other team, bids you made and achievements.
 
 ## Keeping the table going without me
 
-There's a line for the next players, and it goes in order: pairs, single players and me. If somebody's phone drops, a bot plays for them and the bot finishes the game if they don't come back. The next person in line comes up when the game is over, and partners come up together. I can also put somebody in a bot's seat in the middle of a game, and they sit down at the next hand. When you lose, you tap Play again or you just watch, so nobody loses a game they walked away from. There's also a chat with a filter on it and a vote to kick somebody who isn't playing right. I also have moderators, the Den Mother and the Den Fathers. They can change the rules and reset the table, so a game keeps going when I'm not there.
+There's a line for the next players, and it goes in order: pairs, single players and me. If somebody's phone drops, a bot plays for them and the bot finishes the game if they don't come back. The next person in line comes up when the game is over, and partners come up together. I can also put somebody in a bot's seat in the middle of a game, and they sit down at the next hand. When you lose, you tap Play again or you just watch, so nobody loses a game they walked away from. There's also a chat with a filter on it, where you can @ somebody, and a vote to kick somebody who isn't playing right. I also have moderators, the Den Mother and the Den Fathers. They can change the rules and reset the table, so a game keeps going when I'm not there.
 
 ## Tools
 
@@ -62,10 +80,10 @@ The players in these pictures are made up.
 
 ## What's new
 
+- **January 1, 2027:** The big Spades update: a home screen, nine lessons, 52 levels, badges in four ranks, free coins with a shop, smarter bots, and a real shuffle and cut.
 - **December 31, 2026:** I can now put somebody in a bot's seat in the middle of a game. They sit down when the next hand is dealt.
 - **December 31, 2026:** No more reneging: you play the suit that was led, and the cards you can't play go dark.
 - **December 30, 2026:** After a loss you choose: play again or just watch, so a forgotten phone can't cost you a game.
 - **December 30, 2026:** Watch from any player's seat on your phone, a fairer line when a bot is at the table, and two new kings.
-- **December 29, 2026:** You can renege now, and you can get caught: call it, pick who and pick the book. Bids go by team, and the leaderboard ranks how good you are.
 
 [Back to the showcase](../README.md)
