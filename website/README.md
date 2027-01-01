@@ -76,10 +76,10 @@ These are pictures of the real public pages.
 
 ## What's new
 
+- **December 30, 2026:** Gave the show's moderators one simple list of jobs, pinned announcements on every moderator's screen, and put their live chat inside the four game control panels
 - **December 28, 2026:** The Leaderboard page has a Saiikhotic Records button for clips of people rapping on the show
 - **December 28, 2026:** The Line: no nightly limit on Super Skips; Skip Drop is 2 skips a night, any mix.
 - **December 28, 2026:** Family Feud leaderboard: Fast Money Best Attempt, Fast Money Wins and Assists; nine boards in three rows.
 - **December 27, 2026:** Leaderboards: Family Feud now goes by points per game, Wheel of Fortune shows all-time winnings, and every place counts straight from 1.
-- **December 27, 2026:** New leaderboards for every game, your own stats and level on your profile, a daily check-in, and one free skip for every account.
 
 [Back to the showcase](../README.md)

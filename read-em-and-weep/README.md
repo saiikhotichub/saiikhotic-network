@@ -26,7 +26,7 @@ When a word wins, I can put the sound-it-out line up on the board.
 
 *The sound-it-out line, for when the word wins*
 
-There are four rounds worth 100, 200, 300 and 500, and the Final Boss card pays double. Players also get one Phone a Friend. There's a bonus round with nothing but tongue-twisters, easy and hard ones mixed.
+There are four rounds worth 100, 200, 300 and 500, and the Final Boss card pays double. Players also get one Phone a Friend. There are two bonus rounds: one with nothing but tongue-twisters, and a Word Unscrambler where you work out the scrambled word before the clock runs out.
 
 ![The Final Boss round pays double](shots/05-final-boss.png)
 
@@ -44,12 +44,13 @@ The leaderboard goes by accuracy: how many cards you read right out of all the c
 
 ## Tools
 
-HTML, CSS and JavaScript in the browser, with 870 cards so far. I design it, direct it and test it, and I build it with AI coding agents.
+HTML, CSS and JavaScript in the browser, with 2,370 cards and 250 scrambled words so far. I design it, direct it and test it, and I build it with AI coding agents.
 
 The players in these pictures are made up.
 
 ## What's new
 
+- **December 30, 2026:** A harder deck with 2,370 cards, and a new bonus round, the Word Unscrambler
 - **December 27, 2026:** The player tiles work like my other games, and the leaderboard goes by reading accuracy.
 - **December 24, 2026:** I added a bonus round with nothing but tongue-twisters, all four levels mixed, and wrote 40 new ones.
 

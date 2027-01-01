@@ -47,9 +47,11 @@ This page is the proof of work. Everything here is something I designed, directe
 
 ## What's new
 
-- **December 30, 2026** · [Spades](spades/README.md): Letting the renege clock run out uses up your one call for the game.
+- **December 31, 2026** · [Spades](spades/README.md): No more reneging: you play the suit that was led, and the cards you can't play go dark.
+- **December 30, 2026** · [saiikhoticnetwork.live](website/README.md): Gave the show's moderators one simple list of jobs, pinned announcements on every moderator's screen, and put their live chat inside the four game control panels
+- **December 30, 2026** · [Read 'em and Weep](read-em-and-weep/README.md): A harder deck with 2,370 cards, and a new bonus round, the Word Unscrambler
 - **December 30, 2026** · [Spades](spades/README.md): After a loss you choose: play again or just watch, so a forgotten phone can't cost you a game.
-- **December 30, 2026** · [Spades](spades/README.md): Watch from any player's seat on your phone, a fairer line when a bot is at the table, one renege call a game, and two new kings.
+- **December 30, 2026** · [Spades](spades/README.md): Watch from any player's seat on your phone, a fairer line when a bot is at the table, and two new kings.
 - **December 29, 2026** · [Spades](spades/README.md): You can renege now, and you can get caught: call it, pick who and pick the book. Bids go by team, and the leaderboard ranks how good you are.
 - **December 29, 2026** · [Spades](spades/README.md): Spades has a whole new look, with a new table, cards and player pictures, and phones always show the game sideways.
 - **December 28, 2026** · [Wheel of Fortune-style game](wheel-of-fortune/README.md): The wheel's spin and clicks play at half volume, so they sit under the voices.
@@ -57,5 +59,3 @@ This page is the proof of work. Everything here is something I designed, directe
 - **December 28, 2026** · [saiikhoticnetwork.live](website/README.md): The Line: no nightly limit on Super Skips; Skip Drop is 2 skips a night, any mix.
 - **December 28, 2026** · [saiikhoticnetwork.live](website/README.md): Family Feud leaderboard: Fast Money Best Attempt, Fast Money Wins and Assists; nine boards in three rows.
 - **December 28, 2026** · [Spades](spades/README.md): The board rule is gone: everybody bids what they want, and either partner can go Nil.
-- **December 28, 2026** · [Family Feud-style game](family-feud/README.md): Host picks the two Fast Money players and who goes first, and taps who said the steal. Assists count now.
-- **December 27, 2026** · [Stream overlays](stream-overlays/README.md): The moving line at the bottom of the stream now has a black bar behind it, so the words are clear on any background.

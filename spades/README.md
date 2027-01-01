@@ -34,7 +34,7 @@ The table, the cards and the player pictures got a whole new design. Every card 
 
 ## On the phone
 
-The phone tells you when it's your turn. You bid from it and you play your cards from it. You bid what you want, and if your partner already bid, you see their number next to yours. While everybody is bidding, partners can talk with one tap, like "I got nothing" or "I'm going Nile", and the whole table sees it.
+The phone tells you when it's your turn. You bid from it and you play your cards from it. The cards you can't play go dark, so you always follow suit. You bid what you want, and if your partner already bid, you see their number next to yours. While everybody is bidding, partners can talk with one tap, like "I got nothing" or "I'm going Nile", and the whole table sees it.
 
 The game always shows sideways on a phone, even if you hold it upright or your rotation is locked, so the cards stay big enough to read and tap.
 
@@ -45,14 +45,6 @@ The game always shows sideways on a phone, even if you hold it upright or your r
 ![A player's phone: their cards, the table and whose turn it is](shots/07-phone-hand.jpg)
 
 *A player's phone: their cards, the table and whose turn it is*
-
-## Getting caught
-
-You can play the wrong suit and the game won't tell on you. If somebody thinks you did it, they tap Renege, pick who and pick the book, with every book face down and 30 seconds on the clock. Get it right and 30 points change teams at the end of the hand. Get it wrong and the points go the other way. Everybody gets one call a game, and letting the clock run out uses it up.
-
-![Calling a renege: pick who, then pick the book, with 30 seconds on the clock](shots/08-phone-renege.png)
-
-*Calling a renege: pick who, then pick the book, with 30 seconds on the clock*
 
 ## The leaderboard
 
@@ -70,9 +62,9 @@ The players in these pictures are made up.
 
 ## What's new
 
-- **December 30, 2026:** Letting the renege clock run out uses up your one call for the game.
+- **December 31, 2026:** No more reneging: you play the suit that was led, and the cards you can't play go dark.
 - **December 30, 2026:** After a loss you choose: play again or just watch, so a forgotten phone can't cost you a game.
-- **December 30, 2026:** Watch from any player's seat on your phone, a fairer line when a bot is at the table, one renege call a game, and two new kings.
+- **December 30, 2026:** Watch from any player's seat on your phone, a fairer line when a bot is at the table, and two new kings.
 - **December 29, 2026:** You can renege now, and you can get caught: call it, pick who and pick the book. Bids go by team, and the leaderboard ranks how good you are.
 - **December 29, 2026:** Spades has a whole new look, with a new table, cards and player pictures, and phones always show the game sideways.
 
