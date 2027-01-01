@@ -47,6 +47,7 @@ This page is the proof of work. Everything here is something I designed, directe
 
 ## What's new
 
+- **December 31, 2026** · [Spades](spades/README.md): I can now put somebody in a bot's seat in the middle of a game. They sit down when the next hand is dealt.
 - **December 31, 2026** · [Spades](spades/README.md): No more reneging: you play the suit that was led, and the cards you can't play go dark.
 - **December 30, 2026** · [saiikhoticnetwork.live](website/README.md): Gave the show's moderators one simple list of jobs, pinned announcements on every moderator's screen, and put their live chat inside the four game control panels
 - **December 30, 2026** · [Read 'em and Weep](read-em-and-weep/README.md): A harder deck with 2,370 cards, and a new bonus round, the Word Unscrambler
@@ -58,4 +59,3 @@ This page is the proof of work. Everything here is something I designed, directe
 - **December 28, 2026** · [saiikhoticnetwork.live](website/README.md): The Leaderboard page has a Saiikhotic Records button for clips of people rapping on the show
 - **December 28, 2026** · [saiikhoticnetwork.live](website/README.md): The Line: no nightly limit on Super Skips; Skip Drop is 2 skips a night, any mix.
 - **December 28, 2026** · [saiikhoticnetwork.live](website/README.md): Family Feud leaderboard: Fast Money Best Attempt, Fast Money Wins and Assists; nine boards in three rows.
-- **December 28, 2026** · [Spades](spades/README.md): The board rule is gone: everybody bids what they want, and either partner can go Nil.

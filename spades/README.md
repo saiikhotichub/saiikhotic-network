@@ -52,7 +52,7 @@ It ranks how good you are, so playing the most games doesn't put you first. Win 
 
 ## Keeping the table going without me
 
-There's a line for the next players, and it goes in order: pairs, single players and me. If somebody's phone drops, a bot plays for them and the bot finishes the game if they don't come back. The next person in line comes up when the game is over, and partners come up together. When you lose, you tap Play again or you just watch, so nobody loses a game they walked away from. There's also a chat with a filter on it and a vote to kick somebody who isn't playing right. I also have moderators, the Den Mother and the Den Fathers. They can change the rules and reset the table, so a game keeps going when I'm not there.
+There's a line for the next players, and it goes in order: pairs, single players and me. If somebody's phone drops, a bot plays for them and the bot finishes the game if they don't come back. The next person in line comes up when the game is over, and partners come up together. I can also put somebody in a bot's seat in the middle of a game, and they sit down at the next hand. When you lose, you tap Play again or you just watch, so nobody loses a game they walked away from. There's also a chat with a filter on it and a vote to kick somebody who isn't playing right. I also have moderators, the Den Mother and the Den Fathers. They can change the rules and reset the table, so a game keeps going when I'm not there.
 
 ## Tools
 
@@ -62,10 +62,10 @@ The players in these pictures are made up.
 
 ## What's new
 
+- **December 31, 2026:** I can now put somebody in a bot's seat in the middle of a game. They sit down when the next hand is dealt.
 - **December 31, 2026:** No more reneging: you play the suit that was led, and the cards you can't play go dark.
 - **December 30, 2026:** After a loss you choose: play again or just watch, so a forgotten phone can't cost you a game.
 - **December 30, 2026:** Watch from any player's seat on your phone, a fairer line when a bot is at the table, and two new kings.
 - **December 29, 2026:** You can renege now, and you can get caught: call it, pick who and pick the book. Bids go by team, and the leaderboard ranks how good you are.
-- **December 29, 2026:** Spades has a whole new look, with a new table, cards and player pictures, and phones always show the game sideways.
 
 [Back to the showcase](../README.md)
