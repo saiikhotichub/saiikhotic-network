@@ -38,6 +38,8 @@ The phone tells you when it's your turn. You bid from it and you play your cards
 
 The game always shows sideways on a phone, even if you hold it upright or your rotation is locked, so the cards stay big enough to read and tap.
 
+The cards land in the middle a little crooked, like somebody tossed them, and the card that takes the lead lands on top. Hit a power slam and the table shakes, harder each time. Chat is one slim bar, and new messages float over the table for a few seconds.
+
 ![The same moment on a player's phone](shots/06-phone-bidding.jpg)
 
 *The same moment on a player's phone*
@@ -80,10 +82,10 @@ The players in these pictures are made up.
 
 ## What's new
 
+- **January 2, 2027:** On the PC, the books you win now sit beside each player instead of running into the middle.
+- **January 2, 2027:** I made Spades smoother on phones: moving the cards takes about half the work it did before.
+- **January 1, 2027:** A new phone table: bigger cards that land loose in the middle, power slams that shake the table harder each time, and a slim chat that floats over the game.
 - **January 1, 2027:** The big Spades update: a home screen, nine lessons, 52 levels, badges in four ranks, free coins with a shop, smarter bots, and a real shuffle and cut.
 - **December 31, 2026:** I can now put somebody in a bot's seat in the middle of a game. They sit down when the next hand is dealt.
-- **December 31, 2026:** No more reneging: you play the suit that was led, and the cards you can't play go dark.
-- **December 30, 2026:** After a loss you choose: play again or just watch, so a forgotten phone can't cost you a game.
-- **December 30, 2026:** Watch from any player's seat on your phone, a fairer line when a bot is at the table, and two new kings.
 
 [Back to the showcase](../README.md)

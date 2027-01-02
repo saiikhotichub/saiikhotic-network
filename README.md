@@ -47,6 +47,9 @@ This page is the proof of work. Everything here is something I designed, directe
 
 ## What's new
 
+- **January 2, 2027** · [Spades](spades/README.md): On the PC, the books you win now sit beside each player instead of running into the middle.
+- **January 2, 2027** · [Spades](spades/README.md): I made Spades smoother on phones: moving the cards takes about half the work it did before.
+- **January 1, 2027** · [Spades](spades/README.md): A new phone table: bigger cards that land loose in the middle, power slams that shake the table harder each time, and a slim chat that floats over the game.
 - **January 1, 2027** · [Spades](spades/README.md): The big Spades update: a home screen, nine lessons, 52 levels, badges in four ranks, free coins with a shop, smarter bots, and a real shuffle and cut.
 - **December 31, 2026** · [Spades](spades/README.md): I can now put somebody in a bot's seat in the middle of a game. They sit down when the next hand is dealt.
 - **December 31, 2026** · [Spades](spades/README.md): No more reneging: you play the suit that was led, and the cards you can't play go dark.
@@ -56,6 +59,3 @@ This page is the proof of work. Everything here is something I designed, directe
 - **December 30, 2026** · [Spades](spades/README.md): Watch from any player's seat on your phone, a fairer line when a bot is at the table, and two new kings.
 - **December 29, 2026** · [Spades](spades/README.md): You can renege now, and you can get caught: call it, pick who and pick the book. Bids go by team, and the leaderboard ranks how good you are.
 - **December 29, 2026** · [Spades](spades/README.md): Spades has a whole new look, with a new table, cards and player pictures, and phones always show the game sideways.
-- **December 28, 2026** · [Wheel of Fortune-style game](wheel-of-fortune/README.md): The wheel's spin and clicks play at half volume, so they sit under the voices.
-- **December 28, 2026** · [saiikhoticnetwork.live](website/README.md): The Leaderboard page has a Saiikhotic Records button for clips of people rapping on the show
-- **December 28, 2026** · [saiikhoticnetwork.live](website/README.md): The Line: no nightly limit on Super Skips; Skip Drop is 2 skips a night, any mix.
